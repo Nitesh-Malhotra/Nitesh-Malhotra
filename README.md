@@ -17,7 +17,7 @@ On every site below I defined the business logic, the user journey and the conte
 | [nsat.narayanagroup.com](https://nsat.narayanagroup.com/) | NSAT, Narayana's national scholarship test for Classes V to X, online and offline | NSAT 2026: marketing spend cut from ₹1.5 Cr to ₹60 lakh, 85,000 registrations, ₹1.2 Cr revenue, revenue per marketing rupee doubled. |
 | [prodigystudent.narayanagroup.com](https://prodigystudent.narayanagroup.com/) | NPGE, the Narayana Prodigy Gateway Exam for admission to Prodigy programs | NPGE brings in 55% of Prodigy's long-term admissions. |
 | [nsatstar.narayanagroup.com](https://nsatstar.narayanagroup.com/) | NSAT STAR, a free talent search test run with partner schools | |
-| [ioqm.co.in](https://ioqm.co.in) | Standalone product for IOQM (maths olympiad) aspirants. I conceived it and picked the domain. | 4,000+ paid registrations over two cycles, with 25 to 30% of free users moving to paid. |
+| [ioqm.co.in](https://ioqm.co.in) | Standalone product for IOQM (maths olympiad) aspirants. I conceived it and picked the domain. | 4,000+ paid registrations over two cycles. 25 to 30% of them went on to buy Prodigy products. |
 
 ### Vedantu (Dec 2019 to Jul 2023)
 
@@ -25,11 +25,15 @@ On every site below I defined the business logic, the user journey and the conte
 - Business owner of Vedantu's first hybrid centre, in Muzaffarpur: 312 admissions.
 - CEO and CAO Office: modelled 8 strategic projects, 6 went live.
 
-## Tools I've built
+## Projects
 
-**Student result engine.** An offline Python tool I conceived and vibe-coded with Claude for NSAT, IOQM and the olympiads. Reports went from marks, percentage and scholarship to topic-wise performance, accuracy and difficulty analysis, percentile and rank, with clear improvement areas for every student. The code isn't public because it runs on student data.
-
-**Kathaa AI system.** [Kathaa](https://kathalife.in) is my wife's Banarasi saree brand. I'm building its AI system with agent graphs, where several agents work toward one goal and their outputs feed back into the next run.
+| Project | What it is | Status |
+|---|---|---|
+| [Kathaa Intelligence](projects/kathaa-intelligence.md) | The AI system behind Kathaa, my wife's Banarasi saree brand: KAME, Communication 360, Hermes agent and the Control Tower, and how they connect | In design and early build |
+| [Axiom](projects/axiom.md) | Student performance analytics that closes the loop from test to diagnosis, plan and measured improvement | Product definition |
+| [IOQM result template and engine](projects/ioqm-result-template.md) | Offline Python result engine, vibe-coded with Claude, that turned marks-only results into topic, accuracy and difficulty analysis | In use |
+| [Is the saree declining?](projects/saree-decline-research.md) | Research note on India's saree market, FY2019 to FY2029 | Done |
+| [Firi case study](projects/firi-demand-supply-case-study.md) | Catalogue, demand and supply analysis of a Gurugram quick-commerce beauty start-up | Done |
 
 ## How I use AI
 
