@@ -6,17 +6,13 @@ Firi is a quick-commerce beauty and personal care start-up in Gurugram that prom
 
 ## 1. Catalogue
 
-- Read all 9,875 product listings in Firi's sitemap. Only 368 had a live price at the time, which tells you the active range is much smaller than the listed one.
-- Grouped the catalogue by category, product type, brand and price band.
+- Of 9,875 products listed, only 368 had a live price at the time, so the active range is much smaller than the listed one.
+- Grouped by category, product type, brand and price band.
 - Most of the range is imported skincare (French pharmacy, Korean and Japanese brands) at roughly ₹1,000 to 2,500 a product.
 
 ## 2. Demand
 
-For the top 40 brands:
-
-- **India and global demand:** ratings, review counts and monthly sales estimates on Amazon India and Amazon US.
-- **Search interest by state:** Google Trends for Haryana (Gurugram), Delhi, Maharashtra, Karnataka, Telangana, Tamil Nadu, West Bengal and Uttar Pradesh. Google only splits India by state, so these are state-level estimates.
-- **Head-to-head with Indian brands:** each imported brand against its closest Indian competitor by product type and price, for example COSRX vs Pilgrim, CeraVe vs Re'equil, The Ordinary vs Minimalist.
+For the top 40 brands, marketplace signals in India and abroad were combined with search interest across Indian states. Each imported brand was set against its closest Indian rival on product type and price, which shows whether a customer is paying for something she can't get from a cheaper Indian brand.
 
 ## 3. Supply and location: why these parts of Gurugram
 
@@ -28,12 +24,9 @@ For the top 40 brands:
 
 ## 4. Market size
 
-A household funnel workbook from total addressable market down to the obtainable share in Firi's service area, with a parallel track for women, and low, base and high scenarios. Every number is formula-driven, with a sheet explaining each derivation.
+Sized from all households down to the share Firi could realistically win in its service area, with low, base and high cases.
 
 ## Limits
 
 Distances, inventory value and the reasons behind Firi's choices are my estimates and inferences from public data. They are hypotheses to test with the founders, not facts.
 
-## Tools
-
-Apify for scraping and aggregation, Amazon and Google Trends data, Claude for analysis, Excel for the models.
